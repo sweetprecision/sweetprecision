@@ -1,9 +1,4 @@
-<details>
-<summary> </summary>
-
-$\color{#E7C6B5}{\text{I AM SO TORN BETWEEN TF2 AND DEADLOCK BRO STRANGLES MYSELF.}}$
-
-</details>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=700&pause=1000&color=830303&center=true&width=435&lines=CRAWL+ON+ME;SINK+INTO+ME;DIE+FOR+ME;LIVING+DEAD+GIRL+!)](https://git.io/typing-svg)
 
 <img width="736" height="414" alt="8a49e6a3a8bb19b60e6a38eea3264155" src="https://github.com/user-attachments/assets/d86af928-c503-45c1-aa65-87d769655da7" />
 
