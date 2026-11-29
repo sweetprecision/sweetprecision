@@ -20,4 +20,4 @@ $\color{#830303}{\text{peeking in here i see? go, shoo. this is under constructi
 
 <img width="1280" height="107" alt="tumblr_175e089bd1e3541c21ab77850ba0b05b_f65de6b9_1280" src="https://github.com/user-attachments/assets/8fb6b86e-6a03-4ad4-9ec7-b0200555a631" />
 
-best viewed in pc.
+best viewed in pc(?).
